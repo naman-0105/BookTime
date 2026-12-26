@@ -1,8 +1,8 @@
-# InTime
+# BookTime
 
 A meeting scheduling web application built with React, Node.js, and PostgreSQL. It allows hosts to define event types, set weekly availability schedules, share public booking links, and receive automated email confirmations.
 
-**Live Demo:** [https://intime.namangoyal.dev](https://intime.namangoyal.dev)
+**Live Demo:** [https://booktime.namangoyal.dev](https://booktime.namangoyal.dev)
 
 ---
 
@@ -73,7 +73,7 @@ A meeting scheduling web application built with React, Node.js, and PostgreSQL. 
 
 ```env
 # Database
-DATABASE_URL="postgresql://username:password@localhost:5432/intime?schema=public"
+DATABASE_URL="postgresql://username:password@localhost:5432/booktime?schema=public"
 
 # Server & Auth
 PORT=5000
@@ -84,7 +84,7 @@ COOKIE_DOMAIN=localhost
 
 # Email Delivery (Resend - Optional in development)
 RESEND_API_KEY=re_your_api_key_here
-EMAIL_FROM=InTime <onboarding@resend.dev>
+EMAIL_FROM=BookTime <onboarding@resend.dev>
 
 # Google Sign-In (Optional)
 GOOGLE_CLIENT_ID=your_google_client_id.apps.googleusercontent.com
